@@ -1,4 +1,4 @@
-# React, Vite 개발 환경 설정하기   
+# 01.React, Vite 개발 환경 설정하기   
 
 1. Node.js 설치 확인 
 2. React + Vite 프로젝트 생성하기       
